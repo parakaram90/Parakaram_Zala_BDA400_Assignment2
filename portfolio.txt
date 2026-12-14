@@ -1,0 +1,4 @@
+# Example diversified watchlist (Yahoo Finance ticker symbols)
+AAPL
+MSFT
+NVDA
